@@ -1,3 +1,6 @@
+> **[Deadline tracker](./local-reports) · Added in the sammi1223 fork**  
+> Find late work and upcoming deadlines in saved Plane work items. Download [index.html](./local-reports/index.html) and open it locally to try the synthetic sample. [Tests](./local-reports/report.test.cjs) · [Upstream](https://github.com/makeplane/plane)
+
 <br /><br />
 
 <p align="center">
